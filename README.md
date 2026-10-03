@@ -1,6 +1,6 @@
 # 5th Semester AI & ML Practicals 🤖
 
-This repository contains the AI and Machine Learning programs I practiced as part of my 5th semester practicals.
+This repository contains the AI and Machine Learning programs I practiced as part of my diploma 5th semester practicals in.
 
 These programs are mainly for learning, practice, and understanding the concepts covered in my college syllabus.
 
